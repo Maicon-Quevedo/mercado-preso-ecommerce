@@ -7,7 +7,7 @@ E-commerce fictício desenvolvido com **HTML5** e **CSS3** puro (sem frameworks 
 O **Mercado Preso** conta atualmente com duas páginas principais:
 
 ### 🏠 Home (`index.html`)
-- Header fixo com logo, título e barra de pesquisa centralizada
+- Header fixo com logo clicável (leva para o home), título e barra de pesquisa centralizada
 - Banner de destaque/ofertas
 - Grade de produtos com imagem, nome e preço, cada card linkando para sua respectiva página de detalhes
 - Footer com formulário de contato, links de ajuda/políticas e seção "Sobre nós"
@@ -32,12 +32,13 @@ O **Mercado Preso** conta atualmente com duas páginas principais:
 ├── index.html      # Página inicial (home) com lista de produtos
 ├── produto1.html   # Página de detalhes do produto
 ├── style.css       # Estilos do site
+├── imagens/        # Imagens da logo, banner e produtos
 └── README.md       # Este arquivo
 ```
 
 ## 🎨 Funcionalidades / destaques do layout
 
-- **Header** com barra de pesquisa centralizada via `position: absolute` + `transform: translateX(-50%)`
+- **Header** com logo e título agrupados em um único link (`.nome-logo`) e barra de pesquisa centralizada via `position: absolute` + `transform: translateX(-50%)`
 - **Banner de ofertas** ocupando a largura total da página
 - **Lista de produtos** organizada em cards com `display: flex`, com o card do Produto 1 já navegando para sua página de detalhes (demais produtos ainda sem página própria)
 - **Layout de produto** estruturado com Flexbox (`display: flex` em `column` e `row`), separando imagem, informações e área de compra
@@ -49,7 +50,7 @@ O **Mercado Preso** conta atualmente com duas páginas principais:
 
 Não é necessário nenhuma instalação. Basta:
 
-1. Baixar ou clonar todos os arquivos (`index.html`, `produto1.html` e `style.css`, mantendo-os na mesma pasta)
+1. Baixar ou clonar o projeto, mantendo a estrutura de pastas (a pasta `imagens/` precisa ficar junto dos arquivos HTML e do `style.css`)
 2. Abrir o arquivo `index.html` diretamente no navegador
 
 ## 📄 Licença

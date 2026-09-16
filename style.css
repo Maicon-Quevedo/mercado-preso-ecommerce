@@ -35,7 +35,7 @@ footer{
 .titulo-logo{
     color: #00008b;
     font-size: 20px;
-    font-family: sans-serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     padding: 10px;
 }
 
@@ -45,9 +45,15 @@ footer{
     align-items: center;
 }
 
+.nome-logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
 .img-logo{
-    width: 20px;
-    height: 20px;
+    width: 45px;
+    height: 40px;
 }
 
 .barra-pesquisa{
