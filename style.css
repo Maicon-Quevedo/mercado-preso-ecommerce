@@ -26,7 +26,7 @@ main{
 
 footer{
     background-color: yellow;
-    height: 250px;
+    min-height: 250px;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -52,7 +52,7 @@ footer{
 }
 
 .img-logo{
-    width: 45px;
+    width: auto;
     height: 40px;
 }
 
@@ -75,6 +75,8 @@ footer{
 
 .lista-produtos{
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 15px;
 }
 
@@ -92,13 +94,19 @@ footer{
 
 .img-banner{
     width: 100%;
-    height: 500px;
+    height: auto;
+    aspect-ratio: 1280 / 500;
+    object-fit: cover;
     border-radius: 5px;
 }
 
 .div-footer{
     padding: 20px;
     display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .entre-em-contato{
@@ -110,19 +118,25 @@ footer{
 #contato-nome{
     background-color: #eeeeee;
     border-radius: 5px;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
 }
 
 #contato-email{
     background-color: #eeeeee;
     border-radius: 5px;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
 }
 
 #contato-mensagem{
     background-color: #eeeeee;
     border-radius: 5px;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
     height: 50px;
 }
 
@@ -152,7 +166,8 @@ footer{
 .apresentacao-produto{
     display: flex;
     flex-direction: column;
-    width: 1500px;
+    width: 100%;
+    max-width: 1500px;
 }
 
 .voltar{
@@ -167,6 +182,12 @@ footer{
 .produto-conteudo{
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.produto-conteudo > img{
+    max-width: 100%;
+    height: auto;
 }
 
 .titulo-produto{
@@ -185,7 +206,9 @@ footer{
 
 .info-produto{
     padding: 20px;
-    width: 500px;
+    flex: 1 1 320px;
+    min-width: 0;
+    box-sizing: border-box;
 }
 
 .desc-produto{
@@ -201,6 +224,8 @@ footer{
     padding: 20px;
     display: flex;
     flex-direction: column;
+    flex: 0 1 380px;
+    box-sizing: border-box;
 }
 
 .frete{
@@ -267,8 +292,10 @@ footer{
 .avaliacoes-produto{
     display: flex;
     flex-direction: column;
-    width: 1500px;
+    width: 100%;
+    max-width: 1500px;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 .avaliacoes-titulo{
@@ -277,4 +304,41 @@ footer{
 
 .avaliacao{
     padding: 20px;
+}
+
+/* ---------- Telas pequenas (celular e tablet) ---------- */
+@media (max-width: 800px){
+    header{
+        height: auto;
+    }
+
+    .div-header{
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 8px;
+        box-sizing: border-box;
+    }
+
+    .barra-pesquisa{
+        position: static;
+        transform: none;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    main{
+        padding: 12px;
+    }
+
+    .produto{
+        width: 100%;
+        max-width: 250px;
+        box-sizing: border-box;
+    }
+
+    .img-produto{
+        width: 100%;
+        height: auto;
+    }
 }
