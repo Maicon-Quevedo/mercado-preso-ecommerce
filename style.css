@@ -144,6 +144,7 @@ footer{
     display: flex;
     flex-direction: column;
     gap: 10px;
+    flex: 0 1 400px;
 }
 
 .footer-centro{
