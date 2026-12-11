@@ -91,6 +91,8 @@ footer{
 .img-produto{
     width: 250px;
     height: 250px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 .img-banner{
@@ -188,8 +190,11 @@ footer{
 }
 
 .produto-conteudo > img{
+    width: 500px;
     max-width: 100%;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 .titulo-produto{
@@ -281,6 +286,12 @@ footer{
     margin-top: 20px;
     display: flex;
     flex-direction: row;
+}
+
+#vendedor img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
 }
 
 .vendido-por{
